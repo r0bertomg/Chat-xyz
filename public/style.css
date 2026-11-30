@@ -1,14 +1,14 @@
-:root {
-  color-scheme: light;
-  --fundo: #000000;
-  --borda: #575757;
-  --cinza: #000000;
-  --texto: #000000;
-  --texto-suave: #8e8e8e;
-  --azul: #0095f6;
-  --azul-escuro: #1877f2;
-  --erro: #ed4956;
-  --gradiente: linear-gradient(135deg, #405de6, #833ab4 45%, #c13584 75%, #fd1d1d);
+input,
+select,
+option {
+  color: #f5f5f5;
+  caret-color: #f5f5f5;
+}
+
+#entrada input,
+#entrada select,
+option {
+  background-color: #262626;
 }
 
 * {
